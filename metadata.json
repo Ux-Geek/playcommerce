@@ -1,0 +1,6 @@
+{
+  "name": "Maginari",
+  "description": "Scandinavian utility meets youthful streetwear energy. Curated independent brands, limited drops, technical outerwear, and everyday statement pieces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
